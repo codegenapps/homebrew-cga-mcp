@@ -5,20 +5,20 @@
 class CgaMcp < Formula
   desc "CGA Master Control Program (MCP) CLI"
   homepage "https://github.com/codegenapps/cga-mcp"
-  version "1.26.0"
+  version "1.27.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.26.0/cga-mcp_1.26.0_darwin_amd64.tar.gz"
-      sha256 "35f43ce3cab4ae1c9e51858b9cd5af5dc871c7a17fb53d7f3220452f5c3b7e24"
+      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.27.0/cga-mcp_1.27.0_darwin_amd64.tar.gz"
+      sha256 "7f01027df82d620aa76e55a7c3e5791728fc58f856430b662dd9f755b8ce259e"
 
       define_method(:install) do
         bin.install "cga-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.26.0/cga-mcp_1.26.0_darwin_arm64.tar.gz"
-      sha256 "feb65d6ca51bea2f92c3ca55e7a3b6d06af7d51deccfd3bb15607214d6751d4f"
+      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.27.0/cga-mcp_1.27.0_darwin_arm64.tar.gz"
+      sha256 "64e558a2a6696844f48499c237ea70676a3058ce2be19f32730a38d2a7532fb8"
 
       define_method(:install) do
         bin.install "cga-mcp"
@@ -28,15 +28,15 @@ class CgaMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.26.0/cga-mcp_1.26.0_linux_amd64.tar.gz"
-      sha256 "dd36ac7c082e49fc31a667ceb7bc185319da291f1d225bd2664fee1301d58b34"
+      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.27.0/cga-mcp_1.27.0_linux_amd64.tar.gz"
+      sha256 "3dc565d9d9267a941199e22be07b9e43c1dad7f5a6d5a08427c18537dfc45231"
       define_method(:install) do
         bin.install "cga-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.26.0/cga-mcp_1.26.0_linux_arm64.tar.gz"
-      sha256 "5ae2c1bd72a6f3fe8dbe260776b07adb6f96529ca9bebd5709a0ee1afafaf998"
+      url "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.27.0/cga-mcp_1.27.0_linux_arm64.tar.gz"
+      sha256 "612543b2d4366fada8cf1c5988e90f0bec9eb9905efd4409f6b74641cba8e0f3"
       define_method(:install) do
         bin.install "cga-mcp"
       end
